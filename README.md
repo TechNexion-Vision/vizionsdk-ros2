@@ -65,7 +65,7 @@ Clone this wrapper into a ROS 2 workspace:
 ```bash
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
-git clone https://github.com/TechNexion-Vision/vizionsdk-ros2-wrapper.git vizionsdk_ros2
+git clone https://github.com/TechNexion-Vision/vizionsdk-ros2.git vizionsdk_ros2
 cd ~/ros2_ws
 ```
 
